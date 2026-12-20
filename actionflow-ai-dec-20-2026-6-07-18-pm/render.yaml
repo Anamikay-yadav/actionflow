@@ -3,6 +3,7 @@ services:
     name: actionflow-ai
     runtime: node
     plan: free
+    rootDir: actionflow-ai-dec-20-2026-6-07-18-pm
     buildCommand: npm run build
     startCommand: npm run start
     healthCheckPath: /api/health
