@@ -1,0 +1,6 @@
+{
+  "name": "ActionFlow AI",
+  "description": "From Problem Detection to Intelligent Action. An AI-powered problem-solving and multi-agent action management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
